@@ -10,6 +10,8 @@ Build a Document Q&A System where a user can ask questions and get accurate, gro
 
 **Use case:** A student has notes/documents on AI topics and wants to query them conversationally. The system retrieves the most relevant passage and generates a precise, source-cited answer.
 
+<img width="1440" height="900" alt="Screenshot 2026-05-02 at 3 32 32 PM" src="https://github.com/user-attachments/assets/3c4dab36-fde5-409c-9349-3f4ea708fbb2" />
+
 ---
 
 ## Tools and Technologies
